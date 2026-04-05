@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-jqa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Very simple LinkedIn API example powered by Jooja Quick Auth",
+  "scripts": {
+    "me": "node --env-file=.env src/index.js"
+  },
+  "dependencies": {
+    "jooja-quick-auth": "github:jooja-mind/jooja-auth-hub-client"
+  }
+}
